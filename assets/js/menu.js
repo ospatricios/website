@@ -1,5 +1,5 @@
 document.addEventListener('DOMContentLoaded', () => {
-    const menuPrincipal = document.getElementById('menu');
+/*     const menuPrincipal = document.getElementById('menu');
     const htmlMenu = `
                 <a class="navbar-brand logo" href="#"> <img class="logo" src="assets/images/logo.png" /> </a>
                 <div class="social-media">
@@ -17,7 +17,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     <a class="navbar-item" href="#localizacao">Localização</a>
                     <button id="btn-abrir-reserva" class="header-btn"> Reservas</button>
                 </div>\n`;
-    menuPrincipal.innerHTML = htmlMenu;
+    menuPrincipal.innerHTML = htmlMenu; */
 
     const lightboxHTML = `
                 <!-- Lightbox de Reserva -->

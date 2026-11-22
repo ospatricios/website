@@ -284,7 +284,7 @@ body {
 }
 
 .card-per-pax {
-    font-size: 0.85em;
+    font-size: 0.95em;
     color: var(--text-light);
 }
 
@@ -293,7 +293,37 @@ body {
     margin-top: 0.55em;
 }
 
+.price-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 15px;
+    width: 60%;         /* Reduz a largura para 60% do container */
+    margin-left: auto;  /* Empurra para o centro (junto com o margin-right) */
+    margin-right: auto; /* Empurra para o centro */
+}
 
+.price-line {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 15px;
+    border-bottom: 1px dashed var(--gold);
+}
+
+.price-line:last-child {
+    border-bottom: none;
+}
+
+.price-line .qtd-pax {
+    font-size: 1.3em;
+    font-weight: bold;
+    color: #8B1E15;
+}
+
+.price-right {
+    text-align: right;
+}
 /* CONDITIONS */
 .conditions {
     padding: 30px;
@@ -425,5 +455,9 @@ body {
 
     .price-card::after {
         display: none;
+    }
+
+    .price-list {
+        width: 100%; /* Força a ocupar a tela inteira no celular */
     }
 }

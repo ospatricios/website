@@ -76,6 +76,20 @@
         <!-- Onde o conteúdo do JSON será injetado -->
         <div id="cardapio"></div>
 
+        <div id="prato-lightbox" class="lightbox-overlay prato-lightbox" role="dialog" aria-modal="true"
+            aria-labelledby="prato-modal-titulo" aria-describedby="prato-modal-descricao" aria-hidden="true">
+            <div class="lightbox-container prato-modal">
+                <button class="lightbox-fechar" id="fechar-prato" type="button" aria-label="Fechar detalhes">&times;</button>
+                <img id="prato-modal-imagem" class="prato-modal-imagem" src="" alt="">
+                <div class="prato-modal-conteudo">
+                    <p id="prato-modal-categoria" class="prato-modal-categoria"></p>
+                    <h2 id="prato-modal-titulo" class="prato-modal-titulo"></h2>
+                    <p id="prato-modal-descricao" class="prato-modal-descricao"></p>
+                    <p id="prato-modal-preco" class="prato-modal-preco"></p>
+                </div>
+            </div>
+        </div>
+
         <footer>
             <p>&copy; 2026 Restaurante Os Patrícios. Todos os direitos reservados.</p>
         </footer>

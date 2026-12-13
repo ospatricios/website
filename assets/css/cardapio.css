@@ -61,6 +61,16 @@ section .voltar-topo{
     gap: 15px; /* Cria um espaço de 15px entre as 3 divs */
 }
 
+.menu-item[role="button"] {
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.menu-item[role="button"]:focus-visible {
+    outline: 3px solid var(--dourado);
+    outline-offset: 5px;
+}
+
 .item-img {
     border: 2px solid var(--dourado);
     background-color: white;
@@ -105,6 +115,65 @@ section .voltar-topo{
     margin-top: -5px;
 }
 
+.modal-aberto {
+    overflow: hidden;
+}
+
+.prato-modal {
+    max-width: 900px;
+    max-height: calc(100vh - 40px);
+    overflow-y: auto;
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+}
+
+.prato-modal-imagem {
+    width: 100%;
+    height: 100%;
+    min-height: 360px;
+    object-fit: cover;
+    background-color: white;
+}
+
+.prato-modal-conteudo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 48px 40px;
+}
+
+.prato-modal-categoria {
+    margin: 0 0 8px;
+    color: var(--azul-patricios);
+    font-family: "gitan-latin", sans-serif;
+    font-size: 0.9em;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.prato-modal-titulo {
+    margin: 0 0 18px;
+    color: var(--azul-bacalhau);
+    font-family: "ganache", sans-serif;
+    font-size: 2.8em;
+    font-weight: 400;
+}
+
+.prato-modal-descricao {
+    margin: 0;
+    color: #555;
+    font-family: "gitan-latin", sans-serif;
+    font-size: 1.15em;
+    line-height: 1.7;
+}
+
+.prato-modal-preco {
+    margin: 24px 0 0;
+    color: var(--azul-bacalhau);
+    font-family: "ganache", sans-serif;
+    font-size: 2.2em;
+}
+
 .subsection {
     font-family: "bradley-djr", sans-serif;
     font-weight: 400;
@@ -114,4 +183,25 @@ section .voltar-topo{
     color: var(--azul-bacalhau);
     width: 50%;
     border-bottom: 1px solid var(--dourado);
+}
+
+@media (max-width: 600px) {
+    .prato-modal {
+        display: block;
+    }
+
+    .prato-modal-imagem {
+        display: block;
+        height: 40vh;
+        min-height: 220px;
+        max-height: 360px;
+    }
+
+    .prato-modal-conteudo {
+        padding: 28px 24px;
+    }
+
+    .prato-modal-titulo {
+        font-size: 2.2em;
+    }
 }
